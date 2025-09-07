@@ -8,6 +8,7 @@ B295FF - unit input border
 1F2937 - body bg -dark theme
 CCC1FF - metric details header on dark
 fff - metric text on dark
+273549 - meteric bg on dark
 */
 
 *,
@@ -22,6 +23,155 @@ html {
   font-family: "Inter", sans-serif;
 }
 
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
 button {
+  border: 0;
+  cursor: pointer;
   font-family: inherit;
+}
+
+.btn {
+  padding: 10px 16px;
+  border-radius: 4px;
+  border: 1.2px solid;
+  transition: all 0.23s ease;
+}
+
+.btn--theme {
+  align-self: flex-end;
+  background-color: #b295ff;
+  border-color: #b295ff;
+  color: #fff;
+}
+
+.btn--theme:hover {
+  background-color: #fff;
+  color: #6943ff;
+  border-color: #6943ff;
+}
+
+.btn--cta {
+  font-size: 18px;
+  padding: 13px 28px;
+  background-color: #fff;
+  color: #6943ff;
+}
+
+.btn--cta:hover {
+  background-color: #b295ff;
+}
+
+#conversion-header {
+  background: #6943ff;
+  color: #fff;
+  flex: 1;
+  align-items: center;
+}
+
+#conversion-header .wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+#conversion-body {
+  background-color: #f4f4f4;
+  flex: 2;
+}
+
+.conversion-content {
+  padding: 48px 0;
+  display: flex;
+  justify-content: center;
+  transition: background-color 0.23s ease;
+}
+
+.wrapper {
+  width: 93%;
+  max-width: 500px;
+}
+
+.conversion-title {
+  font-size: 34px;
+  text-align: center;
+}
+
+.conversion-input {
+  width: 120px;
+  height: 90px;
+  font-size: 50px;
+  font-weight: 900;
+  text-align: center;
+  background-color: #6943ff;
+  border: 3px solid #b295ff;
+  border-radius: 4px;
+  color: #fff;
+  outline: none;
+}
+
+::placeholder {
+  color: white;
+}
+
+.conversion-metric {
+  background-color: #fff;
+  padding: 24px;
+  margin-bottom: 32px;
+  text-align: center;
+  border-radius: 4px;
+  transition: color 0.23s ease;
+}
+
+.conversion-metric-title {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #5a537b;
+}
+
+.conversion-text {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  font-size: 15px;
+  flex-direction: column;
+  gap: 8px;
+  color: #353535;
+}
+
+/* dark theme */
+
+[data-theme="dark"] #conversion-body {
+  background-color: #1f2937;
+}
+
+[data-theme="dark"] .conversion-metric {
+  background-color: #273549;
+}
+
+[data-theme="dark"] .conversion-metric-title {
+  color: #ccc1ff;
+}
+
+[data-theme="dark"] .conversion-text {
+  color: #fff;
+}
+
+@media screen and (min-width: 480px) {
+  .conversion-text {
+    flex-direction: row;
+    gap: 0;
+  }
+
+  .conversion-text span:first-of-type:after {
+    content: "|";
+    margin: 0 4px;
+  }
 }

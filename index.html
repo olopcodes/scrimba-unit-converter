@@ -19,37 +19,48 @@
     <link rel="stylesheet" href="index.css" />
     <title>Unit Conversion | Convert units with this app</title>
   </head>
-  <body>
+  <body data-theme="light">
     <!-- header -->
-    <div class="conversion-header">
+    <div id="conversion-header" class="conversion-content">
       <div class="wrapper">
-        <button class="btn-theme"><i class="fa-regular fa-moon"></i></button>
-        <div class="conversion-header-details">
-          <h1 class="conversion-title">Metric/Imperial Unit Conversion</h1>
-          <input type="text" class="unit-input" id="unit-input" />
-          <button id="unit-conversion-btn">Convert</button>
-        </div>
+        <button id="conversion-theme-btn" class="btn btn--theme">
+          <i class="fa-regular fa-moon"></i>
+        </button>
+
+        <h1 class="conversion-title">Metric/Imperial Unit Conversion</h1>
+        <input
+          type="text"
+          class="conversion-input"
+          id="unit-input"
+          placeholder="20"
+        />
+        <button id="conversion-btn" class="btn btn--cta">Convert</button>
       </div>
     </div>
     <!-- body -->
-    <div class="conversion-body">
-      <div id="converson-length" class="conversion-metric">
-        <h2 class="conversion-metric-title">Length (Meter/Feet)</h2>
-        <p id="length-text" class="conversion-text">
-          20 meter = 65.616 feet | 20 feet = 6.096 meters
-        </p>
-      </div>
-      <div id="converson-volume" class="conversion-metric">
-        <h2 class="conversion-metric-title">Volume (Liters/Gallon)</h2>
-        <p id="volume-text" class="conversion-text">
-          20 liters = 5.284 gallons | 20 gallons = 75.708 liters
-        </p>
-      </div>
-      <div id="converson-mass" class="conversion-metric">
-        <h2 class="conversion-metric-title">Mass (Kilograms/Pounds)</h2>
-        <p id="length-text" class="conversion-text">
-          20 meter = 44.092 pounds | 20 pounds = 9.072 kilos
-        </p>
+    <div id="conversion-body" class="conversion-content">
+      <div class="wrapper">
+        <div id="converson-length" class="conversion-metric">
+          <h2 class="conversion-metric-title">Length (Meter/Feet)</h2>
+          <p id="length-text" class="conversion-text">
+            <span>20 meter = 65.616 feet</span>
+            <span>20 feet = 6.096 meters</span>
+          </p>
+        </div>
+        <div id="converson-volume" class="conversion-metric">
+          <h2 class="conversion-metric-title">Volume (Liters/Gallon)</h2>
+          <p id="volume-text" class="conversion-text">
+            <span> 20 pounds = 9.072 kilos </span>
+            <span> 20 gallons = 75.708 liters </span>
+          </p>
+        </div>
+        <div id="converson-mass" class="conversion-metric">
+          <h2 class="conversion-metric-title">Mass (Kilograms/Pounds)</h2>
+          <p id="length-text" class="conversion-text">
+            <span> 20 meter = 44.092 pounds </span>
+            <span> 20 pounds = 9.072 kilos </span>
+          </p>
+        </div>
       </div>
     </div>
 
