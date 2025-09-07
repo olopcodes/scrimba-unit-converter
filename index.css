@@ -1,3 +1,15 @@
+/* 
+6943FF - header-bg
+fff - header-font,button, metric detail bg -light
+f4f4f4 - light-bg - body
+5A537B - metric details header - light
+353535 - metric details text - light
+B295FF - unit input border
+1F2937 - body bg -dark theme
+CCC1FF - metric details header on dark
+fff - metric text on dark
+*/
+
 *,
 *::after,
 *::before {
